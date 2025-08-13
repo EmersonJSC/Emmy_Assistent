@@ -1,0 +1,20 @@
+# Arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Arquivos de cache e logs
+*.log
+*.pot
+*.mo
+
+# Configurações específicas do sistema
+.DS_Store
+Thumbs.db
+
+.env

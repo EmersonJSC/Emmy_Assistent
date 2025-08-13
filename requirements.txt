@@ -1,0 +1,21 @@
+# Arquivo: requirements.txt
+
+# --- APIs e Configuração ---
+google-generativeai
+python-dotenv
+
+# --- Whisper e dependências de áudio ---
+faster-whisper
+SpeechRecognition
+PyAudio
+
+# --- Coqui TTS e Player ---
+TTS==0.22.0
+sounddevice
+soundfile
+
+# --- Dependências de IA com versões fixas para estabilidade ---
+torch==2.1.2
+torchaudio==2.1.2
+torchvision==0.16.2
+transformers==4.35.2
